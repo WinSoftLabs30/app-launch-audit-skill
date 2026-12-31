@@ -80,7 +80,7 @@ JSON output, a CI gate, clean and risky fixtures, sample outputs and a 158-test 
 rules, weights and report shape. Upgrade for the identical score every run and a CI exit
 code.
 
-Paid edition on Agensi: [Vibe-Coded App Launch Audit](https://www.agensi.io/skills/vibe-coded-launch-audit-0-100-score-before-you-ship).
+Paid edition on Agensi: [Vibe-Coded App Launch Audit](https://www.agensi.io/r/WINSOFTLABS30?to=/skills/vibe-coded-launch-audit-0-100-score-before-you-ship).
 
 ## Honest limits
 
